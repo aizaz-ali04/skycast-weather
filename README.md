@@ -21,7 +21,9 @@ A desktop weather application built with **Python** and **Tkinter**, powered by 
 
 ## 📸 Screenshot
 
-*(Add a screenshot of the app here — drag an image into this section on GitHub or reference `screenshot.png`)*
+<img width="959" height="502" alt="Screenshot 2026-07-10 161002" src="https://github.com/user-attachments/assets/5057d977-3399-46c0-94df-77b5280b64fa" />
+<img width="959" height="506" alt="Screenshot 2026-07-10 161035" src="https://github.com/user-attachments/assets/66b1f8e7-58bb-4ed1-b440-bc4cd4de8d6d" />
+
 
 ## 🛠️ Tech Stack
 
