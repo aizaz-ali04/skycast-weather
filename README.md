@@ -44,7 +44,7 @@ A desktop weather application built with **Python** and **Tkinter**, powered by 
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/skycast-weather.git
+git clone https://github.com/<aizaz-ali04>/skycast-weather.git
 cd skycast-weather
 pip install -r requirements.txt
 ```
